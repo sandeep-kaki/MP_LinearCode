@@ -1,0 +1,198 @@
+TC01 - Verify Bill-To Site Lookup
+Objective: Verify the lookup, initial blank value, and available sites when multiple records qualify.
+
+Requirement ID: KKCOMM-15587
+
+Pre-requisite: In each environment, prepare a newly created patient with a Treatment Case ready for submission and two eligible sites for the same Institution and product. Have access to the Service Territory records. Include comparison records that each fail one rule: Active, Type, Institution relationship, or Eligible Product.
+
+Expected result: Bill-To Site appears below Order, starts blank, and offers only eligible sites.
+
+Verification points: Field placement, initial value, eligibility of available sites, and manual selection.
+
+'Step Login as a KK1 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient. Record the Institution and product, enter the PO number, and click Submit Cell Order.
+'Expected The popup opens. Bill-To Site appears below Order in Order Information and is blank before any selection.
+
+'Step Open the Bill-To Site lookup and record the available site names. Open Service Territories in a separate tab, search for each recorded name in the search bar, and open the matching record. Check Type, Active, the relationship to the Institution recorded on the Treatment Case, and Eligible Product. Compare the lookup options with the prepared comparison records.
+'Expected Both eligible sites are listed. Each is active, has Type = Wholesaler, is related to the Treatment Case Institution, and matches the Treatment Case product. Each record that fails one of those criteria is absent.
+
+'Step Return to the popup and select one eligible site.
+'Expected Bill-To Site displays the selected record.
+
+'Step Login as a KK2 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient. Record the Institution and product, enter the PO number, and click Submit Cell Order.
+'Expected The popup opens. Bill-To Site appears below Order in Order Information and is blank before any selection.
+
+'Step Open the Bill-To Site lookup and record the available site names. Open Service Territories in a separate tab. Search for each name, open its record, and verify Type, Active, the relationship to the Treatment Case Institution, and Eligible Product. Compare the lookup options with the prepared comparison records.
+'Expected Both eligible sites are listed and meet all four criteria. Each record that fails a criterion is absent.
+
+'Step Return to the popup and select one eligible site.
+'Expected Bill-To Site displays the selected record.
+TC02 - Verify Bill-To Site Prepopulation
+Objective: Verify that the sole eligible site prepopulates when the popup opens.
+
+Requirement ID: KKCOMM-15587
+
+Pre-requisite: Prepare one Treatment Case with exactly one eligible site for the first run. For the Japan runs, prepare one Institution with two active Wholesaler Service Territories, one eligible only for Tecartus and one eligible only for Yescarta. Use a separate newly created patient for each product.
+
+Expected result: The sole eligible site is already populated when the popup opens for each patient.
+
+Verification points: Single-match prepopulation and the two Japan product-specific defaults.
+
+'Step Login as a KK1 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient with one eligible site. Enter the PO number, click Submit Cell Order, and check Bill-To Site before making any selection.
+'Expected Bill-To Site is already populated with the only eligible site for that case.
+
+'Step Login as a KK2 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created Japan Tecartus patient. Enter the PO number, click Submit Cell Order, and check Bill-To Site before making any selection. Record the populated site name.
+'Expected The Tecartus-only site is already populated.
+
+'Step Close the popup. Open the Treatment Case of the newly created Japan Yescarta patient from the same Institution. Enter the PO number, click Submit Cell Order, and check Bill-To Site before making any selection. Record the populated site name.
+'Expected The Yescarta-only site is already populated.
+
+'Step Search for both recorded site names in Service Territories and open their records. Check Type, Active, the Institution relationship, and Eligible Product.
+'Expected Both records are active Wholesalers related to the same Japan Institution. Each site is eligible only for the product of the case on which it appeared.
+TC03 - Verify Required Bill-To Site
+Objective: Verify that a Cell Order cannot be submitted without a Bill-To Site.
+
+Requirement ID: KKCOMM-15587
+
+Pre-requisite: In each environment, use a newly created patient with multiple eligible sites and a valid Order. Have all other required submission inputs available.
+
+Expected result: The specified validation message is displayed and submission is blocked.
+
+Verification points: Blank Bill-To Site, exact message, and order remains unsubmitted.
+
+'Step Login as a KK1 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient, enter the PO number, and click Submit Cell Order.
+'Expected The popup opens with Bill-To Site blank.
+
+'Step Confirm Order and all other required inputs are populated. Leave Bill-To Site blank and click Submit in the popup.
+'Expected “Please select a bill-to site.” appears and the Cell Order is not submitted.
+
+'Step Login as a KK2 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient, enter the PO number, and click Submit Cell Order.
+'Expected The popup opens with Bill-To Site blank.
+
+'Step Confirm Order and all other required inputs are populated. Leave Bill-To Site blank and click Submit in the popup.
+'Expected “Please select a bill-to site.” appears and the Cell Order is not submitted.
+TC04 - Verify Saved Bill-To Site and EBS
+Objective: Verify that the site used at submission is saved on the Treatment Case and sent to EBS.
+
+Requirement ID: KKCOMM-15587
+
+Pre-requisite: In each environment, prepare two newly created patients with independent orders. One case has two eligible sites with distinguishable billing identifiers. The other has exactly one eligible site. Approved outbound integration evidence is needed for the EBS check.
+
+Expected result: The saved and transmitted Bill-To Site matches the final value used to submit each order.
+
+Verification points: Final manual selection, prepopulated selection, saved Bill-To Site, and matching EBS billing identifiers.
+
+'Step Login as a KK1 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient with two eligible sites, enter the PO number, and click Submit Cell Order.
+'Expected The popup opens with Bill-To Site blank.
+
+'Step Select one eligible site, then change the selection to the other. Record the final site and Order reference. Click Submit in the popup.
+'Expected The Cell Order is submitted successfully.
+
+'Step Open the Treatment Case of the separate newly created patient with one eligible site. Enter the PO number and click Submit Cell Order.
+'Expected The popup opens with the sole eligible site already populated.
+
+'Step Record the prepopulated site and Order reference. Click Submit in the popup.
+'Expected The Cell Order is submitted successfully.
+
+'Step For each submitted Treatment Case, check Details → Cell Order Information → Bill-To Site. Use both Order references to verify the corresponding outbound EBS records.
+'Expected Each Treatment Case shows the site used at submission. The bill-to customer account number, party site number, and site use ID sent to EBS match that site for the same order.
+
+'Step Login as a KK2 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient with two eligible sites, enter the PO number, and click Submit Cell Order.
+'Expected The popup opens with Bill-To Site blank.
+
+'Step Select one eligible site, then change the selection to the other. Record the final site and Order reference. Click Submit in the popup.
+'Expected The Cell Order is submitted successfully.
+
+'Step Open the Treatment Case of the separate newly created patient with one eligible site. Enter the PO number and click Submit Cell Order.
+'Expected The popup opens with the sole eligible site already populated.
+
+'Step Record the prepopulated site and Order reference. Click Submit in the popup.
+'Expected The Cell Order is submitted successfully.
+
+'Step For each submitted Treatment Case, check Details → Cell Order Information → Bill-To Site. Use both Order references to verify the corresponding outbound EBS records.
+'Expected Each Treatment Case shows the site used at submission. The bill-to customer account number, party site number, and site use ID sent to EBS match that site for the same order.
+TC05 - Verify No Eligible Bill-To Site
+Objective: Verify that a case with zero eligible sites cannot use an ineligible site or submit with the field blank.
+
+Requirement ID: KKCOMM-15587
+
+Pre-requisite: In each environment, prepare a newly created patient whose Institution has Service Territory records but whose Treatment Case has zero sites meeting all eligibility criteria.
+
+Expected result: No site prepopulates or can be selected. Submission with a blank site is blocked.
+
+Verification points: Zero eligible records, empty lookup where displayed, and blocked submission.
+
+'Step Login as a KK1 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient, enter the PO number, and click Submit Cell Order. If the popup opens, check Bill-To Site and inspect the lookup where available. Record any message shown.
+'Expected No site is prepopulated or offered for selection.
+
+'Step If the popup allows you to click Submit, populate all other required inputs, leave Bill-To Site blank, and click Submit.
+'Expected “Please select a bill-to site.” appears when submitting with the blank field, and the Cell Order is not submitted.
+
+'Step Login as a KK2 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient, enter the PO number, and click Submit Cell Order. If the popup opens, check Bill-To Site and inspect the lookup where available. Record any message shown.
+'Expected No site is prepopulated or offered for selection.
+
+'Step If the popup allows you to click Submit, populate all other required inputs, leave Bill-To Site blank, and click Submit.
+'Expected “Please select a bill-to site.” appears when submitting with the blank field, and the Cell Order is not submitted.
+TC06 - Verify Missing Bill-To Site Use ID
+Objective: Verify the workbook regression scenario for an eligible Bill-To Site with no Site Use ID.
+
+Requirement ID: KKCOMM-15587
+
+Pre-requisite: In each environment, prepare a newly created patient with multiple eligible sites, including one site with a missing Site Use ID. All other order and billing data must be valid.
+
+Expected result: Submission is blocked and the message identifies Bill-To Site Use ID as missing.
+
+Verification points: Site is available for selection, Site Use ID is blank on the selected record, and submission is blocked.
+
+'Step Login as a KK1 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient, enter the PO number, and click Submit Cell Order.
+'Expected The popup opens and Bill-To Site is blank.
+
+'Step Select the prepared site. In a separate tab, search for its name in Service Territories, open the matching record, and check Site Use ID.
+'Expected The popup displays the selected site, and Site Use ID is blank on that Service Territory record.
+
+'Step Return to the popup, confirm the other required inputs are populated, and click Submit.
+'Expected Submission is blocked. The message includes “Cell Order cannot be submitted because the following required fields are missing” and “Missing Field: Bill-To Site Use ID”.
+
+'Step Login as a KK2 Case Manager. Record the URL and username.
+'Expected Login is successful, and the URL and username are recorded.
+
+'Step Open the Treatment Case of the newly created patient, enter the PO number, and click Submit Cell Order.
+'Expected The popup opens and Bill-To Site is blank.
+
+'Step Select the prepared site. In a separate tab, search for its name in Service Territories, open the matching record, and check Site Use ID.
+'Expected The popup displays the selected site, and Site Use ID is blank on that Service Territory record.
+
+'Step Return to the popup, confirm the other required inputs are populated, and click Submit.
+'Expected Submission is blocked. The message includes “Cell Order cannot be submitted because the following required fields are missing” and “Missing Field: Bill-To Site Use ID”.
