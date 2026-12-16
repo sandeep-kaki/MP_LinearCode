@@ -1,1 +1,1452 @@
-
+Test Case 1: Verify Cryoport Commodity Value During FP Scheduling by KK1 Case Manager
+ 
+FreeplaneTool Leaf Node Name: KK1 CM FP Scheduling
+ 
+Objective:
+ 
+Verify that EMPTY CRYO SHIPPER is sent to EBS when FP Delivery is scheduled by KK1 Case Manager for Dewar Type Cryoport.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK1 Case Manager should have access to Kite Konnect Case Management App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK1 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should not be scheduled.
+Empty Dewar Return Order Event should have Dewar Type Cryoport.
+ 
+Expected result:
+ 
+FP Delivery should be scheduled successfully, Actual Final Product Delivery Date should be populated, and the Commodity value should be EMPTY CRYO SHIPPER in the Courier Callout Log Request Body and EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Cryoport.
+Verify FP scheduling by KK1 Case Manager.
+Verify Actual Final Product Delivery Date is populated.
+Verify Commodity value in Courier Callout Log Request Body.
+Verify Commodity value received in EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Cryoport.
+ 
+'Step Login to Kite Konnect Case Management App as KK1 Case Manager. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Click the Final Product Delivery button and schedule FP Delivery.
+ 
+'Expected FP Delivery should be scheduled successfully, and Actual Final Product Delivery Date should be populated.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK1 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP scheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY CRYO SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Cryoport.
+ 
+'Expected Commodity value received in EBS should be EMPTY CRYO SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK1 Case Manager FP Scheduling and Cryoport Commodity mapping.
+ 
+Test Case 2: Verify Cryoport Commodity Value During FP Scheduling by KK2 Case Manager
+ 
+FreeplaneTool Leaf Node Name: KK2 CM FP Scheduling
+ 
+Objective:
+ 
+Verify that EMPTY CRYO SHIPPER is sent to EBS when FP Delivery is scheduled by KK2 Case Manager for Dewar Type Cryoport.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK2 Case Manager should have access to Kite Konnect Case Management App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK2 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should not be scheduled.
+Empty Dewar Return Order Event should have Dewar Type Cryoport.
+ 
+Expected result:
+ 
+FP Delivery should be scheduled successfully, Actual Final Product Delivery Date should be populated, and EMPTY CRYO SHIPPER should be received in EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Cryoport.
+Verify FP scheduling by KK2 Case Manager.
+Verify Actual Final Product Delivery Date.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Cryoport.
+ 
+'Step Login to Kite Konnect Case Management App as KK2 Case Manager. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Click the Final Product Delivery button and schedule FP Delivery.
+ 
+'Expected FP Delivery should be scheduled successfully, and Actual Final Product Delivery Date should be populated.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK2 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP scheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY CRYO SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Cryoport.
+ 
+'Expected Commodity value received in EBS should be EMPTY CRYO SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK2 Case Manager FP Scheduling and Cryoport Commodity mapping.
+ 
+Test Case 3: Verify Cryoport Commodity Value During FP Rescheduling by KK1 Case Manager
+ 
+FreeplaneTool Leaf Node Name: KK1 CM FP Rescheduling
+ 
+Objective:
+ 
+Verify that EMPTY CRYO SHIPPER is sent to EBS when FP Delivery is rescheduled by KK1 Case Manager for Dewar Type Cryoport.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK1 Case Manager should have access to Kite Konnect Case Management App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK1 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should already be scheduled.
+Actual Final Product Delivery Date should be populated.
+Empty Dewar Return Order Event should have Dewar Type Cryoport.
+ 
+Expected result:
+ 
+FP Delivery should be rescheduled successfully, Actual Final Product Delivery Date should reflect the updated date, and EMPTY CRYO SHIPPER should be received in EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Cryoport.
+Verify existing Actual Final Product Delivery Date.
+Verify FP rescheduling and updated delivery date.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Cryoport.
+ 
+'Step Login to Kite Konnect Case Management App as KK1 Case Manager. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Verify the Actual Final Product Delivery Date before rescheduling.
+ 
+'Expected Actual Final Product Delivery Date should display the previously scheduled FP Delivery date.
+ 
+'Step Click the Final Product Delivery button and reschedule FP Delivery to a different date.
+ 
+'Expected FP Delivery should be rescheduled successfully, and Actual Final Product Delivery Date should reflect the updated date.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK1 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP rescheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY CRYO SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Cryoport.
+ 
+'Expected Commodity value received in EBS should be EMPTY CRYO SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK1 Case Manager FP Rescheduling and Cryoport Commodity mapping.
+ 
+Test Case 4: Verify Cryoport Commodity Value During FP Rescheduling by KK2 Case Manager
+ 
+FreeplaneTool Leaf Node Name: KK2 CM FP Rescheduling
+ 
+Objective:
+ 
+Verify that EMPTY CRYO SHIPPER is sent to EBS when FP Delivery is rescheduled by KK2 Case Manager for Dewar Type Cryoport.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK2 Case Manager should have access to Kite Konnect Case Management App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK2 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should already be scheduled.
+Actual Final Product Delivery Date should be populated.
+Empty Dewar Return Order Event should have Dewar Type Cryoport.
+ 
+Expected result:
+ 
+FP Delivery should be rescheduled successfully, Actual Final Product Delivery Date should reflect the updated date, and EMPTY CRYO SHIPPER should be received in EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Cryoport.
+Verify existing FP Delivery date.
+Verify FP rescheduling and updated delivery date.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Cryoport.
+ 
+'Step Login to Kite Konnect Case Management App as KK2 Case Manager. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Verify the Actual Final Product Delivery Date before rescheduling.
+ 
+'Expected Actual Final Product Delivery Date should display the previously scheduled FP Delivery date.
+ 
+'Step Click the Final Product Delivery button and reschedule FP Delivery to a different date.
+ 
+'Expected FP Delivery should be rescheduled successfully, and Actual Final Product Delivery Date should reflect the updated date.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK2 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP rescheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY CRYO SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Cryoport.
+ 
+'Expected Commodity value received in EBS should be EMPTY CRYO SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK2 Case Manager FP Rescheduling and Cryoport Commodity mapping.
+ 
+Test Case 5: Verify Cryoport Commodity Value During FP Scheduling by KK1 HCP User
+ 
+FreeplaneTool Leaf Node Name: KK1 HCP FP Scheduling
+ 
+Objective:
+ 
+Verify that EMPTY CRYO SHIPPER is sent to EBS when FP Delivery is scheduled by KK1 HCP User for Dewar Type Cryoport.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK1 HCP User should have access to Hospital Portal.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK1 patient should be enrolled through Hospital Portal and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should not be scheduled.
+Empty Dewar Return Order Event should have Dewar Type Cryoport.
+ 
+Expected result:
+ 
+FP Delivery should be scheduled successfully, and EMPTY CRYO SHIPPER should be sent to EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Cryoport.
+Verify FP scheduling by HCP User.
+Verify Commodity value in Request Body.
+Verify Commodity value received in EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Cryoport.
+ 
+'Step Login to Hospital Portal as KK1 HCP User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Navigate to Patients tab and open the enrolled patient's record.
+ 
+'Expected Enrolled patient record should be displayed successfully.
+ 
+'Step Schedule FP Delivery using the Hospital Portal scheduling functionality.
+ 
+'Expected FP Delivery should be scheduled successfully.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK1 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP scheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY CRYO SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Cryoport.
+ 
+'Expected Commodity value received in EBS should be EMPTY CRYO SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK1 HCP User FP Scheduling and Cryoport Commodity mapping.
+ 
+Test Case 6: Verify Cryoport Commodity Value During FP Rescheduling by KK1 HCP User
+ 
+FreeplaneTool Leaf Node Name: KK1 HCP FP Rescheduling
+ 
+Objective:
+ 
+Verify that EMPTY CRYO SHIPPER is sent to EBS when FP Delivery is rescheduled by KK1 HCP User for Dewar Type Cryoport.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK1 HCP User should have access to Hospital Portal.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK1 patient should be enrolled through Hospital Portal and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should already be scheduled.
+Empty Dewar Return Order Event should have Dewar Type Cryoport.
+ 
+Expected result:
+ 
+FP Delivery should be rescheduled successfully, and EMPTY CRYO SHIPPER should be received in EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Cryoport.
+Verify existing FP Delivery schedule.
+Verify FP rescheduling by HCP User.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Cryoport.
+ 
+'Step Login to Hospital Portal as KK1 HCP User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Navigate to Patients tab and open the enrolled patient with an existing FP Delivery schedule.
+ 
+'Expected Enrolled patient and existing FP Delivery schedule should be displayed successfully.
+ 
+'Step Reschedule the existing FP Delivery to a different date using the Hospital Portal scheduling functionality.
+ 
+'Expected FP Delivery should be rescheduled successfully to the selected date.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK1 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP rescheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY CRYO SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Cryoport.
+ 
+'Expected Commodity value received in EBS should be EMPTY CRYO SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK1 HCP User FP Rescheduling and Cryoport Commodity mapping.
+ 
+Test Case 7: Verify Cryoport Commodity Value During FP Scheduling by KK1 System Admin
+ 
+FreeplaneTool Leaf Node Name: KK1 Admin FP Scheduling
+ 
+Objective:
+ 
+Verify that EMPTY CRYO SHIPPER is sent to EBS when FP Delivery is scheduled by KK1 System Admin for Dewar Type Cryoport.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK1 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should not be scheduled.
+Empty Dewar Return Order Event should have Dewar Type Cryoport.
+ 
+Expected result:
+ 
+FP Delivery should be scheduled successfully, Actual Final Product Delivery Date should be populated, and EMPTY CRYO SHIPPER should be sent to EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Cryoport.
+Verify FP scheduling by System Admin.
+Verify Actual Final Product Delivery Date.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Cryoport.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Click the Final Product Delivery button and schedule FP Delivery.
+ 
+'Expected FP Delivery should be scheduled successfully, and Actual Final Product Delivery Date should be populated.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP scheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY CRYO SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Cryoport.
+ 
+'Expected Commodity value received in EBS should be EMPTY CRYO SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK1 System Admin FP Scheduling and Cryoport Commodity mapping.
+ 
+Test Case 8: Verify Cryoport Commodity Mapping for Existing KK1 In Flight Orders
+ 
+FreeplaneTool Leaf Node Name: KK1 Cryoport In Flight
+ 
+Objective:
+ 
+Verify that the Commodity value of existing KK1 in flight Empty Dewar Return orders with Dewar Type Cryoport is aligned with EMPTY CRYO SHIPPER after the data update in the lower environment.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+Authorized User should have access to execute the data update in the lower environment.
+Existing KK1 in flight Empty Dewar Return orders with Dewar Type Cryoport should be available.
+Associated enrolled patient, Treatment Case, and Order records should exist.
+Eligible in flight orders with incorrect and already correct Commodity values should be available.
+Existing Commodity values should be available for comparison.
+Required data update should be available for execution.
+ 
+Expected result:
+ 
+Commodity values of eligible Cryoport in flight orders should be aligned with EMPTY CRYO SHIPPER without modifying unrelated records.
+ 
+Verification points:
+ 
+Verify Dewar Type Cryoport.
+Verify existing Commodity values before the data update.
+Verify Commodity values after the data update.
+Verify already correct values remain correct.
+Verify unrelated orders remain unchanged.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Eligible in flight Empty Dewar Return Order Event should have Dewar Type Cryoport.
+ 
+'Step Identify eligible in flight Cryoport orders and record their existing Commodity values along with unrelated orders for comparison.
+ 
+'Expected Existing Commodity values and comparison records should be captured successfully.
+ 
+'Step Execute the required in flight order data update in the lower environment using the authorized data update process.
+ 
+'Expected Data update should complete successfully.
+ 
+'Step Verify the Commodity value of previously incorrect Cryoport in flight orders.
+ 
+'Expected Commodity value should be updated to EMPTY CRYO SHIPPER.
+ 
+'Step Verify the Commodity value of Cryoport in flight orders that were already correct.
+ 
+'Expected Commodity value should remain EMPTY CRYO SHIPPER.
+ 
+'Step Verify the unrelated orders identified before the data update.
+ 
+'Expected Unrelated orders should remain unchanged.
+ 
+Requirement Coverage Mapping:
+ 
+KK1 in flight order data update and Cryoport Commodity mapping.
+ 
+Dewar Type Marken
+Test Case 9: Verify Marken Commodity Value During FP Scheduling by KK1 Case Manager
+ 
+FreeplaneTool Leaf Node Name: KK1 CM FP Scheduling
+ 
+Objective:
+ 
+Verify that EMPTY MARKEN SHIPPER is sent to EBS when FP Delivery is scheduled by KK1 Case Manager for Dewar Type Marken.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK1 Case Manager should have access to Kite Konnect Case Management App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK1 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should not be scheduled.
+Empty Dewar Return Order Event should have Dewar Type Marken.
+ 
+Expected result:
+ 
+FP Delivery should be scheduled successfully, Actual Final Product Delivery Date should be populated, and EMPTY MARKEN SHIPPER should be sent to EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Marken.
+Verify FP scheduling by Case Manager.
+Verify Actual Final Product Delivery Date.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Marken.
+ 
+'Step Login to Kite Konnect Case Management App as KK1 Case Manager. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Click the Final Product Delivery button and schedule FP Delivery.
+ 
+'Expected FP Delivery should be scheduled successfully, and Actual Final Product Delivery Date should be populated.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK1 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP scheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY MARKEN SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Marken.
+ 
+'Expected Commodity value received in EBS should be EMPTY MARKEN SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK1 Case Manager FP Scheduling and Marken Commodity mapping.
+ 
+Test Case 10: Verify Marken Commodity Value During FP Scheduling by KK2 Case Manager
+ 
+FreeplaneTool Leaf Node Name: KK2 CM FP Scheduling
+ 
+Objective:
+ 
+Verify that EMPTY MARKEN SHIPPER is sent to EBS when FP Delivery is scheduled by KK2 Case Manager for Dewar Type Marken.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK2 Case Manager should have access to Kite Konnect Case Management App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK2 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should not be scheduled.
+Empty Dewar Return Order Event should have Dewar Type Marken.
+ 
+Expected result:
+ 
+FP Delivery should be scheduled successfully, Actual Final Product Delivery Date should be populated, and EMPTY MARKEN SHIPPER should be received in EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Marken.
+Verify FP scheduling by KK2 Case Manager.
+Verify Actual Final Product Delivery Date.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Marken.
+ 
+'Step Login to Kite Konnect Case Management App as KK2 Case Manager. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Click the Final Product Delivery button and schedule FP Delivery.
+ 
+'Expected FP Delivery should be scheduled successfully, and Actual Final Product Delivery Date should be populated.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK2 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP scheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY MARKEN SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Marken.
+ 
+'Expected Commodity value received in EBS should be EMPTY MARKEN SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK2 Case Manager FP Scheduling and Marken Commodity mapping.
+ 
+Test Case 11: Verify Marken Commodity Value During FP Rescheduling by KK1 Case Manager
+ 
+FreeplaneTool Leaf Node Name: KK1 CM FP Rescheduling
+ 
+Objective:
+ 
+Verify that EMPTY MARKEN SHIPPER is sent to EBS when FP Delivery is rescheduled by KK1 Case Manager for Dewar Type Marken.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK1 Case Manager should have access to Kite Konnect Case Management App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK1 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should already be scheduled.
+Actual Final Product Delivery Date should be populated.
+Empty Dewar Return Order Event should have Dewar Type Marken.
+ 
+Expected result:
+ 
+FP Delivery should be rescheduled successfully, Actual Final Product Delivery Date should reflect the updated date, and EMPTY MARKEN SHIPPER should be received in EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Marken.
+Verify existing Actual Final Product Delivery Date.
+Verify FP rescheduling and updated delivery date.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Marken.
+ 
+'Step Login to Kite Konnect Case Management App as KK1 Case Manager. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK1 Treatment Case.
+ 
+'Expected KK1 Treatment Case should be displayed successfully.
+ 
+'Step Verify the Actual Final Product Delivery Date before rescheduling.
+ 
+'Expected Actual Final Product Delivery Date should display the previously scheduled FP Delivery date.
+ 
+'Step Click the Final Product Delivery button and reschedule FP Delivery to a different date.
+ 
+'Expected FP Delivery should be rescheduled successfully, and Actual Final Product Delivery Date should reflect the updated date.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK1 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP rescheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY MARKEN SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Marken.
+ 
+'Expected Commodity value received in EBS should be EMPTY MARKEN SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK1 Case Manager FP Rescheduling and Marken Commodity mapping.
+ 
+Test Case 12: Verify Marken Commodity Value During FP Rescheduling by KK2 Case Manager
+ 
+FreeplaneTool Leaf Node Name: KK2 CM FP Rescheduling
+ 
+Objective:
+ 
+Verify that EMPTY MARKEN SHIPPER is sent to EBS when FP Delivery is rescheduled by KK2 Case Manager for Dewar Type Marken.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK2 Case Manager should have access to Kite Konnect Case Management App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK2 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should already be scheduled.
+Actual Final Product Delivery Date should be populated.
+Empty Dewar Return Order Event should have Dewar Type Marken.
+ 
+Expected result:
+ 
+FP Delivery should be rescheduled successfully, Actual Final Product Delivery Date should reflect the updated date, and EMPTY MARKEN SHIPPER should be received in EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Marken.
+Verify existing FP Delivery date.
+Verify FP rescheduling and updated delivery date.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Marken.
+ 
+'Step Login to Kite Konnect Case Management App as KK2 Case Manager. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Verify the Actual Final Product Delivery Date before rescheduling.
+ 
+'Expected Actual Final Product Delivery Date should display the previously scheduled FP Delivery date.
+ 
+'Step Click the Final Product Delivery button and reschedule FP Delivery to a different date.
+ 
+'Expected FP Delivery should be rescheduled successfully, and Actual Final Product Delivery Date should reflect the updated date.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK2 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP rescheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY MARKEN SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Marken.
+ 
+'Expected Commodity value received in EBS should be EMPTY MARKEN SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK2 Case Manager FP Rescheduling and Marken Commodity mapping.
+ 
+Test Case 13: Verify Marken Commodity Value During FP Scheduling by KK2 HCP User
+ 
+FreeplaneTool Leaf Node Name: KK2 HCP FP Scheduling
+ 
+Objective:
+ 
+Verify that EMPTY MARKEN SHIPPER is sent to EBS when FP Delivery is scheduled by KK2 HCP User for Dewar Type Marken.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK2 HCP User should have access to Hospital Portal.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK2 patient should be enrolled through Hospital Portal and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should not be scheduled.
+Empty Dewar Return Order Event should have Dewar Type Marken.
+ 
+Expected result:
+ 
+FP Delivery should be scheduled successfully, and EMPTY MARKEN SHIPPER should be sent to EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Marken.
+Verify FP scheduling by HCP User.
+Verify Commodity value in Request Body.
+Verify Commodity value received in EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Marken.
+ 
+'Step Login to Hospital Portal as KK2 HCP User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Navigate to Patients tab and open the enrolled patient's record.
+ 
+'Expected Enrolled patient record should be displayed successfully.
+ 
+'Step Schedule FP Delivery using the Hospital Portal scheduling functionality.
+ 
+'Expected FP Delivery should be scheduled successfully.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK2 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP scheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY MARKEN SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Marken.
+ 
+'Expected Commodity value received in EBS should be EMPTY MARKEN SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK2 HCP User FP Scheduling and Marken Commodity mapping.
+ 
+Test Case 14: Verify Marken Commodity Value During FP Rescheduling by KK2 HCP User
+ 
+FreeplaneTool Leaf Node Name: KK2 HCP FP Rescheduling
+ 
+Objective:
+ 
+Verify that EMPTY MARKEN SHIPPER is sent to EBS when FP Delivery is rescheduled by KK2 HCP User for Dewar Type Marken.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+KK2 HCP User should have access to Hospital Portal.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK2 patient should be enrolled through Hospital Portal and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should already be scheduled.
+Empty Dewar Return Order Event should have Dewar Type Marken.
+ 
+Expected result:
+ 
+FP Delivery should be rescheduled successfully, and EMPTY MARKEN SHIPPER should be received in EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Marken.
+Verify existing FP Delivery schedule.
+Verify FP rescheduling by HCP User.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Marken.
+ 
+'Step Login to Hospital Portal as KK2 HCP User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Navigate to Patients tab and open the enrolled patient with an existing FP Delivery schedule.
+ 
+'Expected Enrolled patient and existing FP Delivery schedule should be displayed successfully.
+ 
+'Step Reschedule the existing FP Delivery to a different date using the Hospital Portal scheduling functionality.
+ 
+'Expected FP Delivery should be rescheduled successfully to the selected date.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown, select the enrolled patient's KK2 Treatment Case, navigate to the Related tab, and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP rescheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY MARKEN SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Marken.
+ 
+'Expected Commodity value received in EBS should be EMPTY MARKEN SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK2 HCP User FP Rescheduling and Marken Commodity mapping.
+ 
+Test Case 15: Verify Marken Commodity Value During FP Rescheduling by KK2 System Admin
+ 
+FreeplaneTool Leaf Node Name: KK2 Admin FP Rescheduling
+ 
+Objective:
+ 
+Verify that EMPTY MARKEN SHIPPER is sent to EBS when FP Delivery is rescheduled by KK2 System Admin for Dewar Type Marken.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+System Admin should have access to Salesforce and related Callout Logs.
+EBS User should have access to the EBS application.
+KK2 patient should be enrolled and have a Treatment Case and related Order record.
+Cell Order should be submitted.
+Order Status should be Booked.
+Manufacturing Status should be Final Product Ready to Ship.
+FP Delivery should already be scheduled.
+Actual Final Product Delivery Date should be populated.
+Empty Dewar Return Order Event should have Dewar Type Marken.
+ 
+Expected result:
+ 
+FP Delivery should be rescheduled successfully, Actual Final Product Delivery Date should reflect the updated date, and EMPTY MARKEN SHIPPER should be received in EBS.
+ 
+Verification points:
+ 
+Verify Dewar Type Marken.
+Verify existing Actual Final Product Delivery Date.
+Verify FP rescheduling and updated delivery date.
+Verify Commodity value in Request Body and EBS.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Dewar Type should be Marken.
+ 
+'Step Login to Salesforce as System Admin. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Verify the Actual Final Product Delivery Date before rescheduling.
+ 
+'Expected Actual Final Product Delivery Date should display the previously scheduled FP Delivery date.
+ 
+'Step Click the Final Product Delivery button and reschedule FP Delivery to a different date.
+ 
+'Expected FP Delivery should be rescheduled successfully, and Actual Final Product Delivery Date should reflect the updated date.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and open the Courier Callout Log generated for FP rescheduling from Callout Logs.
+ 
+'Expected Corresponding Courier Callout Log should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Courier Callout Log, open the Request Body, and verify the Commodity value.
+ 
+'Expected Commodity value should be EMPTY MARKEN SHIPPER.
+ 
+'Step Login to EBS as EBS User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Verify the Commodity value received in EBS for the Empty Dewar Return Order Event based on Dewar Type Marken.
+ 
+'Expected Commodity value received in EBS should be EMPTY MARKEN SHIPPER.
+ 
+Requirement Coverage Mapping:
+ 
+KK2 System Admin FP Rescheduling and Marken Commodity mapping.
+ 
+Test Case 16: Verify Marken Commodity Mapping for Existing KK2 In Flight Orders
+ 
+FreeplaneTool Leaf Node Name: KK2 Marken In Flight
+ 
+Objective:
+ 
+Verify that the Commodity value of existing KK2 in flight Empty Dewar Return orders with Dewar Type Marken is aligned with EMPTY MARKEN SHIPPER after the data update in the lower environment.
+ 
+Requirement ID:
+ 
+KKCOMM-15697
+ 
+Pre-requisite:
+ 
+Logistics User should have access to Kite Konnect Logistics App.
+Authorized User should have access to execute the data update in the lower environment.
+Existing KK2 in flight Empty Dewar Return orders with Dewar Type Marken should be available.
+Associated enrolled patient, Treatment Case, and Order records should exist.
+Eligible in flight orders with incorrect and already correct Commodity values should be available.
+Existing Commodity values should be available for comparison.
+Required data update should be available for execution.
+ 
+Expected result:
+ 
+Commodity values of eligible Marken in flight orders should be aligned with EMPTY MARKEN SHIPPER without modifying unrelated records.
+ 
+Verification points:
+ 
+Verify Dewar Type Marken.
+Verify existing Commodity values before the data update.
+Verify Commodity values after the data update.
+Verify already correct values remain correct.
+Verify unrelated orders remain unchanged.
+ 
+'Step Login to Kite Konnect Logistics App as Logistics User. Record User Name and URL.
+ 
+'Expected Login should be successful. Record User Name and URL.
+ 
+'Step Open Treatment Cases from Main Menu dropdown and select the enrolled patient's KK2 Treatment Case.
+ 
+'Expected KK2 Treatment Case should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Treatment Case and open the related Order record.
+ 
+'Expected Related Order record should be displayed successfully.
+ 
+'Step Navigate to the Related tab of the Order record and verify the Dewar Type on the Empty Dewar Return Order Event.
+ 
+'Expected Eligible in flight Empty Dewar Return Order Event should have Dewar Type Marken.
+ 
+'Step Identify eligible in flight Marken orders and record their existing Commodity values along with unrelated orders for comparison.
+ 
+'Expected Existing Commodity values and comparison records should be captured successfully.
+ 
+'Step Execute the required in flight order data update in the lower environment using the authorized data update process.
+ 
+'Expected Data update should complete successfully.
+ 
+'Step Verify the Commodity value of previously incorrect Marken in flight orders.
+ 
+'Expected Commodity value should be updated to EMPTY MARKEN SHIPPER.
+ 
+'Step Verify the Commodity value of Marken in flight orders that were already correct.
+ 
+'Expected Commodity value should remain EMPTY MARKEN SHIPPER.
+ 
+'Step Verify the unrelated orders identified before the data update.
+ 
+'Expected Unrelated orders should remain unchanged.
+ 
+Requirement Coverage Mapping:
+ 
+KK2 in flight order data update and Marken Commodity mapping.
