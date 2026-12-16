@@ -1,0 +1,122 @@
+TC03 - Verify Patient Authorization Methods Without a Scheduled Apheresis Date
+
+Objective:
+Verify that an HCP can upload a signed Patient Authorization Form, complete in-person signing, and send the form for electronic signing from Patient Files after registering a patient without scheduling apheresis.
+
+Requirement ID: KKCOMM-16239
+
+Pre-requisite:
+1. HCP access to the Kite Konnect Hospital Portal is available in KK1 and KK2.
+2. Valid enrollment details are available for three new test patients in each environment.
+3. A valid signed Patient Authorization Form in PDF format is available for the PDF upload.
+4. Test patient details for in-person signing and access to a test recipient email inbox are available.
+
+Expected result:
+The HCP can access Complete Patient Authorization from Patient Files for patients registered without a scheduled apheresis date. The signed PDF uploads successfully, in-person signing completes, and the electronic signing request reaches the test recipient.
+
+Verification points:
+1. Complete Patient Authorization is available in Patient Files after saving a new patient without scheduling apheresis.
+2. The signed form uploads successfully using Print and/or Upload PDF.
+3. In-person signing completes successfully using Sign Now (In-Person).
+4. The electronic signing email is received, and the Patient Authorization Form is accessible from the email.
+5. The patient identifier and action date are recorded for each method. The filename is also recorded for the PDF upload.
+
+KK1
+
+'Step Log in to the Kite Konnect Hospital Portal as a KK1 HCP. Record the portal URL and username.
+'Expected Login is successful, and the portal URL and username are recorded.
+
+Print and/or Upload PDF
+
+'Step Open Enroll Patient. Enter the required details for the first new patient, select the therapy, and proceed to Apheresis Scheduling.
+'Expected Apheresis Scheduling is displayed for the selected therapy.
+
+'Step Leave the apheresis date unselected and click Save without scheduling apheresis.
+'Expected The patient is registered without a scheduled apheresis date, and the Patients tab opens.
+
+'Step Locate the newly registered patient card. Click View Details, open Patient Files, click Complete Patient Authorization, and select Print and/or Upload PDF.
+'Expected Patient Authorization opens for the selected patient, and the PDF upload option is available.
+
+'Step Select the signed Patient Authorization Form in PDF format and upload it. Record the patient identifier, uploaded filename, and upload date.
+'Expected The signed form uploads successfully for the selected patient. The patient identifier, filename, and upload date are recorded.
+
+Sign Now (In-Person)
+
+'Step Open Enroll Patient again. Enter the required details for the second new patient, select the therapy, and proceed to Apheresis Scheduling.
+'Expected Apheresis Scheduling is displayed for the selected therapy.
+
+'Step Leave the apheresis date unselected and click Save without scheduling apheresis.
+'Expected The second patient is registered without a scheduled apheresis date, and the Patients tab opens.
+
+'Step Locate the second patient's card. Click View Details, open Patient Files, click Complete Patient Authorization, and select Sign Now (In-Person).
+'Expected The in-person signing option is available for the selected patient.
+
+'Step Start the in-person signing workflow and complete the signature using the test patient details. Record the patient identifier and signing date.
+'Expected In-person signing completes successfully for the selected patient. The patient identifier and signing date are recorded.
+
+Send for Electronic Signing
+
+'Step Open Enroll Patient again. Enter the required details for the third new patient, select the therapy, and proceed to Apheresis Scheduling.
+'Expected Apheresis Scheduling is displayed for the selected therapy.
+
+'Step Leave the apheresis date unselected and click Save without scheduling apheresis.
+'Expected The third patient is registered without a scheduled apheresis date, and the Patients tab opens.
+
+'Step Locate the third patient's card. Click View Details, open Patient Files, click Complete Patient Authorization, and select Send for Electronic Signing.
+'Expected The electronic signing option is available for the selected patient.
+
+'Step Enter or confirm the test recipient email address and send the form. Record the patient identifier and sent date.
+'Expected The portal indicates that the form was emailed for electronic signing. The patient identifier and sent date are recorded.
+
+'Step Open the test recipient inbox, locate the authorization email, and open the form using the link in the email. If a download option is available, download and open the form.
+'Expected The electronic signing email is received, and the Patient Authorization Form for the selected patient is accessible.
+
+KK2
+
+'Step Log in to the Kite Konnect Hospital Portal as a KK2 HCP. Record the portal URL and username.
+'Expected Login is successful, and the portal URL and username are recorded.
+
+Print and/or Upload PDF
+
+'Step Open Enroll Patient. Enter the required details for the first new patient, select the therapy, and proceed to Apheresis Scheduling.
+'Expected Apheresis Scheduling is displayed for the selected therapy.
+
+'Step Leave the apheresis date unselected and click Save without scheduling apheresis.
+'Expected The patient is registered without a scheduled apheresis date, and the Patients tab opens.
+
+'Step Locate the newly registered patient card. Click View Details, open Patient Files, click Complete Patient Authorization, and select Print and/or Upload PDF.
+'Expected Patient Authorization opens for the selected patient, and the PDF upload option is available.
+
+'Step Select the signed Patient Authorization Form in PDF format and upload it. Record the patient identifier, uploaded filename, and upload date.
+'Expected The signed form uploads successfully for the selected patient. The patient identifier, filename, and upload date are recorded.
+
+Sign Now (In-Person)
+
+'Step Open Enroll Patient again. Enter the required details for the second new patient, select the therapy, and proceed to Apheresis Scheduling.
+'Expected Apheresis Scheduling is displayed for the selected therapy.
+
+'Step Leave the apheresis date unselected and click Save without scheduling apheresis.
+'Expected The second patient is registered without a scheduled apheresis date, and the Patients tab opens.
+
+'Step Locate the second patient's card. Click View Details, open Patient Files, click Complete Patient Authorization, and select Sign Now (In-Person).
+'Expected The in-person signing option is available for the selected patient.
+
+'Step Start the in-person signing workflow and complete the signature using the test patient details. Record the patient identifier and signing date.
+'Expected In-person signing completes successfully for the selected patient. The patient identifier and signing date are recorded.
+
+Send for Electronic Signing
+
+'Step Open Enroll Patient again. Enter the required details for the third new patient, select the therapy, and proceed to Apheresis Scheduling.
+'Expected Apheresis Scheduling is displayed for the selected therapy.
+
+'Step Leave the apheresis date unselected and click Save without scheduling apheresis.
+'Expected The third patient is registered without a scheduled apheresis date, and the Patients tab opens.
+
+'Step Locate the third patient's card. Click View Details, open Patient Files, click Complete Patient Authorization, and select Send for Electronic Signing.
+'Expected The electronic signing option is available for the selected patient.
+
+'Step Enter or confirm the test recipient email address and send the form. Record the patient identifier and sent date.
+'Expected The portal indicates that the form was emailed for electronic signing. The patient identifier and sent date are recorded.
+
+'Step Open the test recipient inbox, locate the authorization email, and open the form using the link in the email. If a download option is available, download and open the form.
+'Expected The electronic signing email is received, and the Patient Authorization Form for the selected patient is accessible.
