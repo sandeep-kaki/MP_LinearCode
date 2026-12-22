@@ -1,0 +1,53 @@
+TC015_FP_Delivery — KKCOMM-10735
+Step 7
+Description
+
+Login to CMTS Portal as Case Manager and identify a Treatment Case with the following details:
+- Therapy = Anito-cel
+- Order = B1
+- Manufacturing Status = FP Ready to Ship
+- Actual Final Product Delivery Date populated with a past date
+- Actual Infusion Date = Null
+Login as System Admin, navigate to the related Care Program Product record and record the Material Discard Lead Days value.
+
+Expected Result
+
+The Treatment Case should be displayed with the required details. The configured Material Discard Lead Days value should be recorded.
+Step 8
+Description
+
+Login to Hospital Portal as the HCP associated with the identified Anito-cel patient. Navigate to the Delivered Patient tab, click Enter Patient Infusion, enter the date and submit.
+
+Expected Result
+
+Patient Infusion Date should be saved successfully.
+Step 9
+Description
+
+Login to Admin app as System Admin. Open the corresponding Treatment Case and verify the Material Discard Date on the related Final Product Delivery Order Event. Verify the EBS callout log, outbound payload and the corresponding order in EBS.
+
+Expected Result
+
+Material Discard Date should be populated as Actual Infusion Date + Material Discard Lead Days.
+
+The order should be automatically submitted to EBS without manual submission. The Material Discard Date in the payload and EBS should match the calculated value.
+Step 10
+Description
+
+Login to CMTS Portal as Case Manager. Update the Actual Infusion Date on the same Treatment Case and save. Repeat the verification in Step 9.
+
+Expected Result
+
+Material Discard Date should be recalculated based on the updated Actual Infusion Date and automatically submitted to EBS.
+
+The updated value should match in Kite Konnect, payload and EBS.
+Step 11
+Description
+
+Identify an eligible non-Anito-cel Treatment Case and record the existing EBS callout log as System Admin. Login to CMTS Portal as Case Manager, enter the Actual Infusion Date and save.
+
+Verify the Material Discard Date on the Final Product Delivery Order Event and recheck the EBS callout log as System Admin.
+
+Expected Result
+
+Material Discard Date should not be populated and the order should not be automatically resubmitted to EBS due to the Actual Infusion Date update.
