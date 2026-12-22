@@ -51,3 +51,103 @@ Verify the Material Discard Date on the Final Product Delivery Order Event and r
 Expected Result
 
 Material Discard Date should not be populated and the order should not be automatically resubmitted to EBS due to the Actual Infusion Date update.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Modify existing steps
+Append the following descriptions and expected results without removing the existing content.
+Step 2 – Institution Account
+Additional Description:
+
+Verify the 'Use ATC Auth Form' checkbox in the US Institution Account record. Ensure the checkbox is unchecked.
+
+Additional Expected Result:
+
+The 'Use ATC Auth Form' checkbox should be available below the Website field in the Additional Information section with Read and Edit access for the System Support user.
+Step 15 – Treatment Information (Original Step 13)
+Additional Description:
+
+Verify the DocuSign options and content in the Patient Acknowledgment section before completing authorization.
+
+Additional Expected Result:
+
+All three authorization options (Sign in Person, Send for Signing and Print and Upload) and the existing Kite Patient Acknowledgement Form download option should be available. The ATC consent message should not be displayed.
+2. Add new steps at the end of TC001
+Adjust the step numbering if additional steps have already been inserted.
+Step 37
+Description:
+
+Login to the System Admin App as System Administrator. Open another US Institution Account with 'Use ATC Auth Form' unchecked. Check the checkbox, save the record and verify Account History. Record the Institution name.
+
+Expected Result:
+
+The checkbox should be updated successfully and the changes should be captured in Account History.
+Step 38
+Description:
+
+Login to the Enrollment App as an Enrolling HCP associated with the above Institution. Initiate patient enrollment and proceed to the Treatment Information stage. Verify the DocuSign options and content in Patient Acknowledgment and Commercial Retains. Upload the ATC consent form using Print and Upload and complete enrollment. Record Patient ID.
+
+Expected Result:
+
+Only Print and Upload should be available in Patient Acknowledgment. Sign in Person, Send for Signing and the Kite form download option should not be displayed. The ATC consent message should be displayed. All three authorization options and existing download content should remain available in Commercial Retains. Enrollment should be successful.
+Step 39
+Description:
+
+Navigate to the Patients tab and open Patient Details of another enrolled patient from the same Institution with Patient Authorization and Commercial Retains pending. Verify both sections and complete Commercial Retains authorization using any available option. Record Patient ID.
+
+Expected Result:
+
+Patient Authorization should display only Print and Upload along with the ATC consent message. The Kite form download option should not be displayed. Commercial Retains should retain all three authorization options and existing download content. Commercial Retains authorization should be successful.
+Step 40
+Description:
+
+Login to the System Admin App and record the original Language and Locale of the HCP user. Update them to a supported non-English language and locale. Login back to the Enrollment App, open the patient recorded in Step 39 and verify the Patient Authorization content. Upload the ATC consent form.
+
+Expected Result:
+
+The ATC consent message should be displayed in the selected language and the file should be uploaded successfully.
+Step 41
+Description:
+
+Login to the Enrollment App as an HCP associated with the Institution recorded in Step 2 where 'Use ATC Auth Form' is unchecked. Open an enrolled patient with pending authorization and verify the DocuSign options and content in Patient Details.
+
+Expected Result:
+
+All three authorization options and the existing Kite form download option should be available. The ATC consent message should not be displayed.
+Step 42
+Description:
+
+Login to the Case Management App as Case Manager. Navigate to the patient records recorded in Steps 38 and 39. Verify the uploaded consent files and DocuSign Status records.
+
+Expected Result:
+
+The uploaded consent files should be visible in the respective Patient Person Account records and corresponding DocuSign Status records should be created.
+Step 43
+Description:
+
+Login to the System Admin App. Uncheck 'Use ATC Auth Form' for the Institution recorded in Step 37 and restore the HCP user's original Language and Locale.
+
+Expected Result:
+
+The checkbox should be unchecked, the changes should be captured in Account History and the original Language and Locale of the HCP user should be restored successfully.
