@@ -1,0 +1,13 @@
+Description:
+Navigate to an existing ITM record other than the newly created record, click Edit, clear the Institution field and search for another institution based on the filter criteria (Account Record Type = Institution and Account Owner Profile = Case Manager).
+Expected Result:
+The user should be able to edit the Institution field and find another institution that meets the specified filter criteria.
+Actual Result (if passed):
+The user is able to edit the Institution field and find another institution that meets the specified filter criteria.
+Step 11 – Select and save the record
+Description:
+Select the institution that meets the filter criteria, click Save and verify that the Institution field is updated successfully.
+Expected Result:
+The user should be able to save the ITM record successfully, and the newly selected institution should be reflected in the Institution field.
+Actual Result (if passed):
+The user is able to save the ITM record successfully, and the newly selected institution is reflected in the Institution field.
